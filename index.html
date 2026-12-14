@@ -7,18 +7,23 @@
 :root{--paper:#fcf8f0;--green:#105134;--ink:#202720;--muted:#6f746b;--line:#d8d3c6;--sage:#ebf0df;--deep:#133e2c;--accent:#f5d595;--serif:"Noto Serif CJK TC","Songti TC","PMingLiU",serif;--sans:"Microsoft JhengHei","PingFang TC","Noto Sans CJK TC",sans-serif}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased}button,select,input,textarea{font:inherit;color:inherit}button,select{cursor:pointer}button{border:0;background:transparent;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:.5em;transition:background .16s,box-shadow .16s,transform .16s;color:var(--green);font-weight:650}button:hover:not(:disabled){background:#dce9d9}button:active{transform:scale(.98)}:focus-visible{outline:3px solid #b87b31;outline-offset:4px}
 button:disabled{opacity:.56;cursor:default}svg{display:inline-block;width:1.36em;height:1.36em;flex-shrink:0;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
-[hidden]{display:none!important}h1,h2,h3,p{margin:0}input,textarea,select{min-width:0;border:1px solid #c9c9bb;background:#fffdf7;border-radius:10px;padding:10px 12px}input::placeholder{color:#737a71}label{display:block}header{height:clamp(70px,9.2vh,96px);border-bottom:1px solid #95a995;display:flex;align-items:center;justify-content:space-between;gap:14px}header,.frame{width:95.4%;max-width:1540px;margin:auto}.brand,.tools,.grow,.row,.microw,.statusrow,.foot,.pair,.inline{display:flex;align-items:center}.brand{font-family:var(--serif);font-size:clamp(25px,2.55vw,41px);font-weight:900;letter-spacing:.07em;white-space:nowrap;gap:15px}.brand>svg{color:var(--green);width:1.55em;height:1.55em;stroke-width:1.4}.brand small{font-size:.71em;margin-left:4px;padding-left:24px;border-left:1px solid #a6a398}.tools{gap:clamp(8px,1.1vw,22px);font-size:clamp(15px,1.35vw,20px)}.tools button{padding:6px 8px;border-radius:8px}.tools svg{color:var(--green)}.toggle{width:51px;height:29px;display:inline-flex;align-items:center;background:#9c9f99;border-radius:20px;padding:3px;transition:background .2s}.toggle:after{content:'';display:block;width:23px;height:23px;border-radius:50%;background:var(--paper)}[aria-checked=true] .toggle{background:var(--green);justify-content:end}
+[hidden]{display:none!important}h1,h2,h3,p{margin:0}input,textarea,select{min-width:0;border:1px solid #c9c9bb;background:#fffdf7;border-radius:10px;padding:10px 12px}input::placeholder{color:#737a71}label{display:block}header{height:clamp(70px,9.2vh,96px);border-bottom:1px solid #95a995;display:flex;align-items:center;justify-content:space-between;gap:14px}header,.frame{width:95.4%;max-width:1540px;margin:auto}.brand,.tools,.grow,.row,.microw,.statusrow,.foot,.pair,.inline{display:flex;align-items:center}.brand{font-family:var(--serif);font-size:clamp(25px,2.55vw,41px);font-weight:900;letter-spacing:.07em;white-space:nowrap;gap:15px}.brand>svg{color:var(--green);width:1.55em;height:1.55em;stroke-width:1.4}.brand small{font-size:.71em;margin-left:4px;padding-left:24px;border-left:1px solid #a6a398}.tools{gap:22px;font-size:clamp(15px,1.35vw,20px)}.tools button{padding:6px 8px;border-radius:8px}.tools button:first-child{color:#252e25}.tools svg{color:var(--green)}.toggle{width:51px;height:29px;display:inline-flex;align-items:center;background:#9c9f99;border-radius:20px;padding:3px;transition:background .2s}.toggle:after{content:'';display:block;width:23px;height:23px;border-radius:50%;background:var(--paper)}[aria-checked=true] .toggle{background:var(--green);justify-content:end}
 main{display:grid;grid-template-columns:1.145fr 1fr;gap:clamp(20px,2.05vw,34px);align-items:stretch;margin:clamp(16px,3.2vh,36px) 0 14px}
 .left{min-width:0;display:flex;flex-direction:column;gap:clamp(12px,1.9vh,24px)}.photo{position:relative;aspect-ratio:2.31;max-height:31vh;overflow:hidden;border-radius:21px;background:#d9ceb4}.photo .crop{width:100%;position:absolute;top:50%;transform:translateY(-50%);aspect-ratio:790/350}.photo img{position:absolute;width:200.76%;left:-5.19%;top:-39.14%;display:block;max-width:none}
 .heard{padding:0 12px;min-height:clamp(69px,9.2vh,100px)}.heard .statusrow{gap:12px}.heard span.tag{background:#d9e3c5;border-radius:8px;padding:3px 14px;font-size:clamp(15px,1.25vw,20px);font-weight:600}.elapsed{font-size:14px;color:var(--muted)}#transcript{font-weight:700;font-size:clamp(21px,1.95vw,32px);line-height:1.42;margin-top:7px;overflow-wrap:anywhere}.empty{color:#656e63;font-weight:500!important;font-size:clamp(19px,1.58vw,24px)!important}
 .assistant{background:linear-gradient(115deg,#e3ebd3,#f0f2e4);border-radius:17px;padding:clamp(14px,2vh,24px) clamp(17px,1.7vw,30px);color:var(--green);min-height:clamp(106px,13.1vh,144px)}.assistant.warn{background:#f8ecd4;color:#73441e}.assistant button{color:inherit;font-size:clamp(16px,1.34vw,22px);border-radius:5px}.assistant button svg{width:1.55em;height:1.46em}.assistant button span{border-left:1px solid #94ab8d;padding-left:.72em}#reply{text-wrap:balance;font-size:clamp(22px,1.86vw,32px);font-weight:750;line-height:1.48;margin-top:5px;letter-spacing:.012em}#reply.long{font-size:clamp(19px,1.7vw,28px)}
 .speecharea{text-align:center;position:relative;margin-top:auto;padding:0 0 3px}.microw{justify-content:center;gap:28px}.mic{width:clamp(73px,10.8vh,118px);aspect-ratio:1;border-radius:50%;background:var(--green);color:#fffef5;box-shadow:0 5px 18px #15342117}.mic:hover:not(:disabled),.solid:hover:not(:disabled){background:#217045}.mic svg{width:57%;height:57%;stroke-width:1.45}.mic.active{background:#a4532d;box-shadow:0 0 0 9px #f6e3cc}.wave{display:flex;align-items:center;gap:8px;color:#a0b28e}.wave i{height:13px;border-radius:6px;width:6px;background:currentColor}.wave i:nth-child(2),.wave i:nth-child(4){height:26px}.wave i:nth-child(3){height:40px}.listening .wave i{animation:talk .6s alternate infinite;animation-delay:var(--d);background:var(--green)}@keyframes talk{from{transform:scaleY(.4)}to{transform:scaleY(1.4)}}.miclabel{font-size:clamp(16px,1.28vw,22px);color:var(--green);margin-top:7px;font-weight:650}.typebtn{position:absolute;bottom:3px;right:0;font-size:15px;border:1px solid #c2ccba;border-radius:10px;padding:8px 13px}.typebtn.sample{right:auto;left:0}.typebox{display:flex;gap:8px}.typebox input{flex:1;min-width:0}.typebox button{padding:7px 16px}
 .details{padding:clamp(19px,2.2vw,38px);border:1.3px solid #b7ab94;border-radius:24px;background:#fffcf6;display:flex;flex-direction:column;min-width:0}.heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:clamp(10px,1.85vh,24px);gap:8px}.heading h1{font-size:clamp(32px,3.02vw,50px);font-weight:900;letter-spacing:.08em;font-family:var(--serif);color:var(--deep)}#badge{font-size:clamp(15px,1.35vw,22px);padding:7px 18px;font-weight:700;white-space:nowrap;color:#674313;background:#f9dfa9;border-radius:24px}#badge.ok{color:var(--green);background:#deecd6}
-.row{border-bottom:1px solid var(--line);gap:14px;min-height:clamp(54px,7.7vh,88px);padding:8px 0;font-size:clamp(18px,1.55vw,26px);font-weight:550;line-height:1.4}.row>svg{color:var(--green);width:1.46em;height:1.46em}.row strong{margin-left:auto;text-align:right;font-size:1.16em;letter-spacing:.01em;font-weight:750}.row .unset{font-size:.79em;color:#848477;font-weight:400}.row button{padding:3px;border-radius:6px;font-size:.81em}.row.focus{color:var(--green);font-weight:700}.row.focus strong{color:var(--green)}#detailsList{margin-bottom:14px}#actions{margin-top:auto}#actions h3{color:var(--green);font-size:clamp(18px,1.5vw,23px);margin-bottom:10px}.pair{gap:12px;flex-wrap:wrap}.pair>*{flex:1;min-width:fit-content}.outline,.solid,.chip,.times{border-radius:12px;padding:12px 14px;border:1.4px solid var(--green);font-size:clamp(17px,1.43vw,22px)}.solid{background:var(--green);color:#fffdf7}.chip{font-size:17px;padding:10px 15px}.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}.tips{font-size:clamp(16px,1.32vw,22px);font-weight:600;color:var(--green);text-align:center;margin-top:16px}.guide{padding:18px 20px;background:#eef1e4;border-radius:15px;color:var(--deep);font-size:clamp(17px,1.35vw,23px);line-height:1.6}.guide small{display:block;font-size:.8em;margin-bottom:4px;font-weight:600}.guide>b{font-weight:650}.times{font-variant-numeric:tabular-nums;flex-direction:column;gap:1px;padding:10px 15px;font-size:clamp(23px,2.1vw,36px)}.times small{font-size:.62em}.times:disabled{opacity:1;background:#eeeae4;color:#776e63;border-color:#eeeae4}.times:disabled small{color:#9c4726}.times.next{background:#eaf2e3}.phone{display:flex;gap:10px}.phone input{flex:1;min-width:0;color:var(--green);font-size:clamp(20px,2.1vw,34px);padding:12px;border:2px solid var(--green);font-weight:700;letter-spacing:.04em}.phone button{padding:8px 14px}.sub{text-align:center;color:var(--muted);font-size:clamp(14px,1.11vw,18px);margin-top:12px}.reservation{font-size:clamp(20px,1.7vw,27px);text-align:center;color:var(--green);font-weight:700;border-bottom:1px dashed #b4b7a2;padding-bottom:14px}.reservation b{font-size:1.36em;margin-left:14px;letter-spacing:.07em}.foot{gap:12px;color:var(--muted);font-size:14px;flex-wrap:wrap;padding:12px 0 22px;border-top:1px solid #dedbca}.foot button{font-size:15px;border-radius:7px;padding:3px 5px}.foot a{color:var(--green);font-weight:600;text-decoration:none}.foot a:hover{text-decoration:underline}.foot .space{margin-left:auto}.lamp{width:9px;height:9px;display:inline-block;border-radius:50%;background:#ca903d}.lamp.on{background:#458054}
-dialog{width:min(620px,94vw);padding:28px;border:1px solid #c4bdab;border-radius:23px;color:var(--ink);background:#fffdf7;max-height:92vh;overflow:auto}dialog::backdrop{background:#1a2d2173}dialog h2{color:var(--deep);font:900 26px var(--serif)}dialog p{margin:12px 0;color:#50594e}dialog label{font-weight:600;margin:13px 0 6px}dialog textarea,dialog select{width:100%}dialog .heading{margin-bottom:8px}dialog .heading button{width:35px;height:35px;border-radius:50%}dialog .row{font-size:17px;min-height:48px;font-weight:600}dialog .row select{margin-left:auto;width:115px;padding:6px 9px}.scores{margin:6px 0}.check{display:flex;gap:8px;align-items:center;font-size:15px}input[type=checkbox]{accent-color:var(--green);width:18px;height:18px}#alert{color:#934423;text-align:center;font-weight:600}#alert:empty{display:none}#msg{font-size:14px;color:#884016;line-height:1.45}#msg:empty{display:none}
+.row{border-bottom:1px solid var(--line);gap:14px;min-height:clamp(54px,7.7vh,88px);padding:8px 0;font-size:clamp(18px,1.55vw,26px);font-weight:550;line-height:1.4}.row>svg{color:var(--green);width:1.46em;height:1.46em}.row strong{margin-left:auto;text-align:right;font-size:1.16em;letter-spacing:.01em;font-weight:750}.row .unset{font-size:.79em;color:#848477;font-weight:400}.row button{padding:3px;border-radius:6px;font-size:.81em}.row.focus{color:var(--green);font-weight:700}.row.focus strong{color:var(--green)}#detailsList{margin-bottom:14px}#actions{margin-top:auto}#actions h3{color:var(--green);font-size:clamp(18px,1.5vw,23px);margin-bottom:10px}.pair{gap:12px;flex-wrap:wrap}.pair>*{flex:1;min-width:fit-content}.outline,.solid,.chip,.times{border-radius:12px;padding:12px 14px;border:1.4px solid var(--green);font-size:clamp(17px,1.43vw,22px)}.solid{background:var(--green);color:#fffdf7}.chip{font-size:17px;padding:10px 15px}.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}.tips{font-size:clamp(16px,1.32vw,22px);font-weight:600;color:var(--green);text-align:center;margin-top:16px}.guide{padding:18px 20px;background:#eef1e4;border-radius:15px;color:var(--deep);font-size:clamp(17px,1.35vw,23px);line-height:1.6}.guide small{display:block;font-size:.8em;margin-bottom:4px;font-weight:600}.guide>b{font-weight:650}.times{font-variant-numeric:tabular-nums;flex-direction:column;gap:1px;padding:10px 15px;font-size:clamp(23px,2.1vw,36px)}.times small{font-size:.62em}.times:disabled{opacity:1;background:#eeeae4;color:#776e63;border-color:#eeeae4}.times:disabled small{color:#9c4726}.times.next{background:#eaf2e3}.phone{display:flex;gap:10px}.phone input{flex:1;min-width:0;color:var(--green);font-size:clamp(20px,2.1vw,34px);padding:12px;border:2px solid var(--green);font-weight:700;letter-spacing:.04em}.phone button{padding:8px 14px}.sub{text-align:center;color:var(--muted);font-size:clamp(14px,1.11vw,18px);margin-top:12px}.reservation{font-size:clamp(20px,1.7vw,27px);text-align:center;color:var(--green);font-weight:700;border-bottom:1px dashed #b4b7a2;padding-bottom:14px}.reservation b{font-size:1.36em;margin-left:14px;letter-spacing:.07em}.foot{gap:12px;color:var(--muted);font-size:14px;flex-wrap:wrap;padding:12px 0 22px;border-top:1px solid #dedbca}.foot button{font-size:15px;border-radius:7px;padding:3px 5px}.foot .space{margin-left:auto}.lamp{width:9px;height:9px;display:inline-block;border-radius:50%;background:#ca903d}.lamp.on{background:#458054}
+dialog{width:min(548px,94vw);padding:28px;border:1px solid #c4bdab;border-radius:23px;color:var(--ink);background:#fffdf7;max-height:92vh;overflow:auto}dialog::backdrop{background:#1a2d2173}dialog h2{color:var(--deep);font:900 28px var(--serif)}dialog p{margin:12px 0;color:#50594e}dialog label{font-weight:600;margin:13px 0 6px}dialog textarea,dialog select{width:100%}dialog .heading{margin-bottom:8px}dialog .heading button{width:35px;height:35px;border-radius:50%}dialog .row{font-size:17px;min-height:48px;font-weight:600}dialog .row select{margin-left:auto;width:115px;padding:6px 9px}.scores{margin:6px 0}.check{display:flex;gap:8px;align-items:center;font-size:15px}input[type=checkbox]{accent-color:var(--green);width:18px;height:18px}#alert{color:#934423;text-align:center;font-weight:600}#alert:empty{display:none}#msg{font-size:14px;color:#884016;line-height:1.45}#msg:empty{display:none}.demo .miclabel{color:#8b481b}pre{font:15px/1.6 var(--sans);white-space:pre-wrap;overflow-wrap:anywhere}
+@media(min-width:901px) and (max-height:800px){.row{min-height:6.85vh}.assistant{min-height:96px;padding:12px 20px}main{margin-top:16px}.left{gap:10px}.photo{max-height:28vh}.heard{min-height:63px}.mic{width:74px}#reply{font-size:23px}.heading h1{font-size:34px}.details{padding:22px}.foot{padding:8px 0}.row{font-size:19px}}
+@media(max-width:900px){header,.frame{width:92%}header{height:68px}.brand{gap:8px;font-size:24px}.brand small{display:none}.tools{gap:6px}.tools button{padding:5px}.tools .word{display:none}main{grid-template-columns:1fr;margin:18px auto}.photo{max-height:250px}.details{padding:20px}.row{min-height:56px}.left{gap:13px}.assistant{min-height:96px}.foot{font-size:13px}.foot .space{margin-left:0}.speecharea{padding:6px 0}.mic{width:80px}.wave{gap:5px}.wave i{width:5px}.microw{gap:16px}.miclabel{font-size:16px}#reply.long{font-size:19px}.heading h1{font-size:30px}.typebtn{bottom:42px;padding:8px 10px}.typebtn span{display:none}}
+@media(max-width:470px){.brand{font-size:22px}.brand>svg{width:30px}.wave{display:none}.typebtn span{display:inline}.typebtn{font-size:13px;bottom:44px}.tools{gap:3px}.toggle{width:40px;height:24px}.toggle:after{width:18px;height:18px}.row{gap:8px;font-size:17px}.row strong{font-size:1.06em}.details{padding:17px}.pair{gap:7px}.times{padding:8px 5px;font-size:21px}.foot{gap:5px}.heard{padding:0 4px}.assistant{padding:13px 16px}#reply,#transcript{font-size:20px}.guide{padding:12px}.phone input{font-size:18px}.phone button{font-size:15px}.heading h1{font-size:28px}#badge{padding:5px 12px}dialog{padding:19px}}
+/* 營業時間與時段快選 */
 .brand small{display:flex;flex-direction:column;font:600 clamp(14px,1.06vw,17px)/1.6 var(--sans);letter-spacing:.02em;color:#345841;padding-left:19px;gap:1px;font-variant-numeric:tabular-nums}
 .brand small span+span{color:#495445;font-weight:500;letter-spacing:.025em}
-#dateEcho{margin-top:6px;font-weight:650;font-size:clamp(15px,1.23vw,20px)}#dateEcho:empty{display:none}
+#dateEcho{margin-top:6px;font-weight:650;font-size:clamp(15px,1.23vw,20px)}
+#dateEcho:empty{display:none}
 #actions .slot-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;margin-bottom:10px;font-size:clamp(16px,1.25vw,20px);font-weight:700;color:var(--green)}
 .slot-head .side{display:flex;align-items:center;gap:15px}
 .slot-head button{font-size:14px;color:#3b6651;line-height:1.8;text-decoration:underline;text-underline-offset:3px}
@@ -36,7 +41,7 @@ dialog{width:min(620px,94vw);padding:28px;border:1px solid #c4bdab;border-radius
 #actions .date-title{font-size:clamp(16px,1.3vw,21px);margin:16px 0 8px}
 .chips .chip:hover,.date-opts .chip:hover{background:#e7f0e1}
 .actionsnote{text-align:center;font-size:14px;color:#626f62;margin-top:9px}
-#actions .seats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#actions .seats{display:grid;grid-template-columns:repeat(3,1fr)}
 #actions .seats .chip{min-width:0;text-align:center;margin:0;padding:11px 3px}
 #actions .chairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(69px,1fr));gap:8px}
 #actions .chairs button{padding:8px 3px}
@@ -53,23 +58,68 @@ dialog{width:min(620px,94vw);padding:28px;border:1px solid #c4bdab;border-radius
 .details.hasGrid .tips{font-size:15px;margin-top:9px}
 .details.hasGrid .slotblock:only-child{padding-bottom:6px}
 .details.hasGrid #actions{margin-top:5px}
-.tools #benchBtn{border:1px solid #9bae9d;border-radius:10px;padding:8px 13px;gap:7px;color:#194a34;font-size:clamp(14px,1.05vw,17px);font-weight:650;white-space:nowrap}
-.tools #benchBtn:hover{background:#e9efdf}
-.bench-table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 18px}
-.bench-table th,.bench-table td{padding:7px 8px;border-bottom:1px solid #dedbce;text-align:right;font-variant-numeric:tabular-nums}
-.bench-table th{background:#174632;color:#fff;font-weight:600}
-.bench-table th:first-child,.bench-table td:first-child{text-align:left;font-weight:700}
-.bench-h3{color:var(--deep);font-size:16px;margin:14px 0 4px}
-@media(min-width:901px) and (max-height:800px){.row{min-height:6.85vh}.assistant{min-height:96px;padding:12px 20px}main{margin-top:16px}.left{gap:10px}.photo{max-height:28vh}.heard{min-height:63px}.mic{width:74px}#reply{font-size:23px}.heading h1{font-size:34px}.details{padding:22px}.foot{padding:8px 0}.row{font-size:19px}}
-@media(max-width:900px){header,.frame{width:92%}header{height:auto;min-height:72px;padding:12px 0}.brand{gap:8px;font-size:24px}.brand small{font-size:13px;padding-left:11px}.tools{gap:6px}.tools button{padding:5px}.tools #voice .word{display:none}main{grid-template-columns:1fr;margin:18px auto}.photo{max-height:250px}.details{padding:20px}.row{min-height:56px}.left{gap:13px}.assistant{min-height:96px}.foot{font-size:13px}.foot .space{margin-left:0}.speecharea{padding:6px 0}.mic{width:80px}.wave{gap:5px}.wave i{width:5px}.microw{gap:16px}.miclabel{font-size:16px}#reply.long{font-size:19px}.heading h1{font-size:30px}.typebtn{bottom:42px;padding:8px 10px}.typebtn span{display:none}.timegrid{gap:6px}.tools #benchBtn{font-size:13px;padding:7px 9px}}
-@media(max-width:620px){header{position:relative;padding:12px 0 65px;gap:5px}.brand small{position:absolute;bottom:9px;left:0;flex-direction:column;line-height:1.42;font-size:12.5px;gap:2px;border-left:none;padding:0;margin:0}.tools #benchBtn{position:absolute;bottom:14px;right:0;font-size:13px;gap:5px}.timegrid .times{font-size:16px;gap:3px}.date-opts{gap:4px}.date-opts .chip{font-size:14px}.tools button{font-size:14px;gap:4px;padding:5px 3px}.timehint{font-size:13px}.timegrid{gap:5px}}
-@media(max-width:470px){.brand{font-size:22px}.brand>svg{width:30px}.wave{display:none}.typebtn span{display:inline}.typebtn{font-size:13px;bottom:44px}.tools{gap:3px}.toggle{width:40px;height:24px}.toggle:after{width:18px;height:18px}.row{gap:8px;font-size:17px}.row strong{font-size:1.06em}.details{padding:17px}.pair{gap:7px}.times{padding:8px 5px;font-size:21px}.foot{gap:5px}.heard{padding:0 4px}.assistant{padding:13px 16px}#reply,#transcript{font-size:20px}.guide{padding:12px}.phone input{font-size:18px}.phone button{font-size:15px}.heading h1{font-size:28px}#badge{padding:5px 12px}dialog{padding:19px}}
+@media(min-width:901px) and (max-height:820px){
+  .details.hasGrid{padding:17px 22px}.details.hasGrid .row{min-height:39px;padding:5px 0;font-size:16px}
+  .details.hasGrid .heading h1{font-size:30px}.details.hasGrid .heading{margin-bottom:5px}
+  .details.hasGrid .slotblock:not(:last-child){margin-bottom:10px;padding-bottom:9px}
+  .details.hasGrid .timegrid .times{min-height:44px;font-size:17px;padding:3px 1px}
+  .details.hasGrid .timegrid{gap:6px}.details.hasGrid .guide{font-size:15px;padding:9px 13px}
+  .details.hasGrid .slot-head{margin-bottom:6px}
+  .details.hasGrid #detailsList{margin-bottom:6px}
+  .details.hasGrid .chip{padding-top:7px;padding-bottom:7px}
+  #actions .date-title{margin-top:10px}
+}
+@media(max-width:900px){
+  header{height:auto;min-height:72px;padding:12px 0}
+  .brand small{font-size:13px;padding-left:11px}
+  .left{position:relative}
+  .timegrid{gap:6px}
+  .row.partyrow strong{font-size:.96em}
+}
+@media(max-width:620px){
+  header{position:relative;padding:12px 0 62px;gap:5px}
+  .brand small{position:absolute;bottom:9px;left:0;flex-direction:column;line-height:1.42;font-size:13.5px;gap:2px;border-left:none;padding:0;margin:0}
+  .brand small span+span{font-size:14px;letter-spacing:.03em}
+  .timegrid .times{font-size:16px;gap:3px}
+  .date-opts{gap:4px}.date-opts .chip{font-size:14px}
+  .tools button{font-size:14px;gap:4px;padding:5px 3px}
+  .timehint{font-size:13px}.timegrid{gap:5px}
+  .details.hasGrid .row{font-size:16px}
+  .details.hasGrid .row strong{font-size:1.03em}
+  .details.hasGrid .row.partyrow strong{font-size:.95em}
+  .details.hasGrid #actions{margin-top:0}
+  #actions .chairs{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:360px){
+  .brand{font-size:20px;gap:4px}.tools{gap:2px}.tools button{font-size:13px}.brand>svg{width:23px}.timegrid .times{font-size:15px}
+  .row.partyrow{flex-wrap:wrap;gap:4px}.row.partyrow strong{font-size:15px}
+  .date-opts .chip{font-size:12px}
+}
+/* 實驗錄音只在使用者同意的分頁啟用 */
+.tools{gap:clamp(8px,1.1vw,22px)}
+.tools #collect{border:1px solid #9bae9d;border-radius:10px;padding:8px 13px;gap:8px;color:#194a34;font-size:clamp(14px,1.05vw,17px);font-weight:650;white-space:nowrap}
+.tools #collect:hover{background:#e9efdf}
+#collect .recordDot{display:inline-block;flex:0 0 auto;width:12px;height:12px;border-radius:100%;background:#a94c33;box-shadow:0 0 0 2px #fffaf2,0 0 0 3px #bc7864;margin:0 3px}
+.tools #collect.on{background:#924328;color:white;border-color:#924328}
+.tools #collect.on:hover{background:#78331b}
+#collect.on .recordDot{background:#fff;width:11px;height:11px;border-radius:2px;box-shadow:none}
+#capState{font-size:14px;font-weight:650;color:#86411e;background:#f8ead7;border-radius:11px;padding:8px 13px;line-height:1.5;text-align:center}
+#capState.done{color:#285237;background:#edf2e5}#capState:empty{display:none}
+#capState button{text-decoration:underline;text-underline-offset:3px;margin-left:6px}
+#pop .warncopy{padding:10px 13px;color:#75421c;background:#fbefd9;border-radius:10px;font-size:15px}
+#pop #startCapture{margin-top:12px;font-size:17px}
+#pop .check{line-height:1.45;align-items:flex-start}#pop .check input{margin-top:3px}
+@media(min-width:901px) and (max-width:1140px){.tools,.brand{gap:8px}.brand{font-size:24px}.brand small{padding-left:10px;font-size:13px}.tools #collect{font-size:14px;padding:8px}.tools button{padding-inline:4px}}
+@media(max-width:900px){.tools #collect{font-size:13px;padding:7px 9px}.tools #voice .word{display:none}.tools{gap:6px}}
+@media(min-width:621px) and (max-width:820px){header{padding-bottom:49px;position:relative}.tools #collect{position:absolute;bottom:8px;right:0}.brand small{font-size:12px}.tools{gap:8px}}
+@media(max-width:620px){header{padding-bottom:65px}.tools #collect{position:absolute;bottom:14px;right:0;font-size:13px;gap:5px}.tools{gap:5px}.brand small{font-size:12px}.brand small span+span{font-size:12px}}
+@media(max-width:372px){header{padding-bottom:99px}.tools #collect{bottom:7px;left:0;right:0;width:100%}.brand small{bottom:47px;font-size:13px}.brand small span+span{font-size:13px}}
 </style>
 </head>
 <body>
 <header>
 <div class="brand"><svg viewBox="0 0 47 48" aria-hidden="true"><path d="M7 44 22 7M13 45 38 17"/><g fill="currentColor" stroke="none"><path d="M20 14Q17 6 25 1Q26 10 20 14M17 20Q10 16 15 7Q21 14 17 20M14 28Q5 24 10 15Q17 22 14 28M10 36Q2 33 5 23Q11 27 10 36M19 20Q19 12 30 11Q27 18 19 20M16 27Q17 19 26 19Q24 26 16 27M13 34Q14 26 23 26Q20 33 13 34M34 22Q34 13 44 11Q43 19 34 22M29 27Q24 21 32 15Q35 22 29 27M24 33Q19 27 27 21Q29 29 24 33M19 39Q14 33 22 28Q24 35 19 39M30 28Q36 19 42 22Q39 29 30 28M25 34Q31 25 37 28Q34 35 25 34M20 40Q26 31 32 34Q29 41 20 40"/></g></svg>禾光洋食<small><span>週二至週日營業　週一公休</span><span>11:30–14:00　17:00–21:30</span></small></div>
-<div class="tools"><button id="benchBtn" title="查看 Whisper 辨識實測數據"><i data-icon="chart"></i><span>辨識實測</span></button><button id="voice" role="switch" aria-checked="true" aria-label="語音回覆"><i data-icon="volume"></i><span class="word">語音回覆</span><span class="toggle"></span></button><button id="feedback"><i data-icon="chat"></i>試用回饋</button></div>
+<div class="tools"><button id="collect" aria-pressed="false" title="麥克風實驗"><span class="recordDot" aria-hidden="true"></span><span id="capName">開始收集實驗錄音</span></button><button id="voice" role="switch" aria-checked="true" aria-label="語音回覆"><i data-icon="volume"></i><span class="word">語音回覆</span><span class="toggle"></span></button><button id="feedback"><i data-icon="chat"></i>試用回饋</button></div>
 </header>
 <div class="frame">
 <main>
@@ -83,7 +133,7 @@ dialog{width:min(620px,94vw);padding:28px;border:1px solid #c4bdab;border-radius
 <button class="typebtn" id="keyboard" aria-label="鍵盤輸入"><i data-icon="key"></i><span>鍵盤輸入</span></button><button class="typebtn sample" id="samples" aria-label="試聽語音範例"><i data-icon="play"></i><span>語音範例</span></button>
 </div>
 <form class="typebox" id="typebox" hidden><input id="typed" maxlength="150" autocomplete="off" aria-label="文字指令" placeholder="輸入日期、人數，或說「修改資料」"><button class="solid">送出</button></form>
-<div id="msg" role="status"></div>
+<div id="capState" role="status" aria-live="polite"></div><div id="msg" role="status"></div>
 </section>
 <section class="details">
 <div class="heading"><h1 id="title">訂位明細</h1><span id="badge">等待訂位</span></div>
@@ -92,7 +142,7 @@ dialog{width:min(620px,94vw);padding:28px;border:1px solid #c4bdab;border-radius
 <div id="actions"></div>
 </section>
 </main>
-<footer class="foot"><span class="lamp" id="lamp"></span><span id="modeltext">正在載入語音素材…</span><button id="prefs"><i data-icon="gear"></i>設定</button><span class="space">教學示範，未向實際餐廳送出　·　<a href="https://github.com/evelyn35075/Heguang_v3_Share" target="_blank" rel="noreferrer">GitHub 專案 ↗</a></span><button id="reset"><i data-icon="redo"></i>重新開始</button></footer>
+<footer class="foot"><span class="lamp" id="lamp"></span><span id="modeltext">Whisper 載入中</span><button id="prefs"><i data-icon="gear"></i>設定</button><span class="space">教學示範，未向實際餐廳送出</span><button id="reset"><i data-icon="redo"></i>重新開始</button></footer>
 </div>
 <dialog id="panel"><div class="heading"><h2 id="popTitle"></h2><button id="close" aria-label="關閉"><i data-icon="x"></i></button></div><div id="pop"></div><p id="alert" role="alert"></p></dialog>
 
@@ -115,8 +165,7 @@ const icons={
  chat:'<path d="M3 16V6q0-3 3-3h12q3 0 3 3v9q0 3-3 3h-8l-6 4v-4q-1-1-1-2Z M7 8h10M7 13h6"/>',
  gear:'<path d="M4 7h6m4 0h6M4 17h2m4 0h10"/><circle cx="12" cy="7" r="2.3"/><circle cx="8" cy="17" r="2.3"/>',
  play:'<circle cx="12" cy="12" r="9.5"/><path fill="currentColor" d="M10 8v8l6-4Z"/>',
- stop:'<rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/>',
- chart:'<path d="M4 19h16M7 16v-5m5 5V6m5 10v-8"/>'
+ stop:'<rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/>'
 };
 const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+(icons[k]||'')+'</svg>';
 document.querySelectorAll('[data-icon]').forEach(el=>el.outerHTML=icon(el.dataset.icon));
@@ -131,455 +180,388 @@ const editWords=['日期','時間','人數','座位','姓氏','手機'];
 const safe=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 
 let booking=new HeguangBooking.Booking();
-let state=null,availableClips=[],voice=true,first=true,busy=false,recording=false;
-let activeRec=null,playingAudio=null,playingNode=null,speechID=0,ac=null;
+let state,availableClips=[],voice=true,allowHint=true,first=true,busy=false,recording=false;
+let activeRec=null,playingAudio=null,playingNode=null,speechID=0,ac=null,tally=0;
 let voiceInfo=null,voiceLookup={},bankCache=new Map();
+let take={active:false,batch:'',count:0,items:[]};
 
 function readStoredFeedback(){
-  try{return JSON.parse(localStorage.getItem(FEEDBACK_KEY)||'[]')}catch{return []}
+ try{return JSON.parse(localStorage.getItem(FEEDBACK_KEY)||'[]')}catch{return []}
 }
 function saveStoredFeedback(entry){
-  const list=readStoredFeedback();
-  list.push(entry);
-  try{localStorage.setItem(FEEDBACK_KEY,JSON.stringify(list))}catch{}
-  return list.length;
+ const list=readStoredFeedback();
+ list.push(entry);
+ try{localStorage.setItem(FEEDBACK_KEY,JSON.stringify(list))}catch{}
+ return list.length;
 }
 
-// 瀏覽器版 HsiaoChen 語音拼接引擎（讀取本專案 OGG 語音庫；若瀏覽器不支援 OGG 則自動改用系統 zh-TW 語音）
+function paintCapture(x,msg=''){
+ const was=take.active;
+ take=x;
+ $('collect').classList.toggle('on',x.active);
+ $('collect').setAttribute('aria-pressed',String(x.active));
+ $('capName').textContent=x.active?'停止收集實驗錄音':'開始收集實驗錄音';
+ const banner=$('capState');
+ banner.className=x.active?'':'done';
+ if(x.active)banner.textContent='收集中　·　已存 '+x.count+' 句　｜　'+(msg||'只有麥克風的語音會記入本批次');
+ else if(was||msg)banner.textContent=msg||('已停止收集。'+(x.count?'共 '+x.count+' 句。':'沒有新增錄音。'));
+ else if(!take.batch)banner.textContent='';
+}
+function toggleCapture(start){
+ if(busy||recording)return;
+ if(start){
+  const now=new Date();
+  const batch=now.toISOString().replace(/[-:T]/g,'').slice(0,14);
+  paintCapture({active:true,batch,count:0,items:[]});
+  $('panel').close();
+ }else{
+  const count=take.count;
+  const items=take.items||[];
+  paintCapture({active:false,batch:take.batch,count,items},'已停止收集。'+(count?'共 '+count+' 句（線上示範僅暫存於目前分頁，完整本機錄音請使用 Notebook）。':'沒有新增錄音。'));
+ }
+}
+$('collect').onclick=()=>{
+ if(busy||recording)return;
+ if(take.active){toggleCapture(false);return}
+ halt();
+ openPanel('開始收集實驗錄音','<p>開啟後，每次按麥克風說話，系統都會將本次語音與初次辨識文字存到本機。辨識失敗的有聲片段也會保留，供你回放與校正。</p><p class="warncopy">請使用虛構姓氏與範例電話 0912-345-678。鍵盤文字、語音範例、助手回覆與未收音的片段不會加入實驗。</p><p>「停止收集實驗錄音」或「重新開始」會結束這一批。關閉視窗後，本機已存的錄音仍會保留。</p><label class="check"><input id="consent" type="checkbox">我已取得說話者同意，了解這批錄音會保存在本機。</label><div class="pair"><button id="startCapture" disabled class="solid">開始收集</button></div>');
+ $('consent').onchange=()=>$('startCapture').disabled=!$('consent').checked;
+ $('startCapture').onclick=()=>{if($('consent').checked)toggleCapture(true)}
+};
+
+// 瀏覽器版 HsiaoChen 語音拼接（讀取專案內附的 OGG 片段；若瀏覽器不支援 OGG 則自動退回系統繁中語音）
 function voiceKey(text){return String(text||'').normalize('NFKC').replace(/\s+/g,'')}
 async function loadVoiceIndex(){
-  try{
-    const res=await fetch(ASSET_BASE+'/voice/index.json');
-    if(!res.ok)throw Error('index');
-    voiceInfo=await res.json();
-    voiceLookup={};
-    for(const k of Object.keys(voiceInfo.parts||{}))voiceLookup[voiceKey(k)]=k;
-  }catch{voiceInfo=null}
+ try{
+  const res=await fetch(ASSET_BASE+'/voice/index.json');
+  if(!res.ok)throw Error('index');
+  voiceInfo=await res.json();
+  voiceLookup={};
+  for(const k of Object.keys(voiceInfo.parts||{}))voiceLookup[voiceKey(k)]=k;
+ }catch{voiceInfo=null}
 }
 async function getAudioCtx(){
-  if(!ac){const Ctx=window.AudioContext||window.webkitAudioContext;ac=new Ctx();}
-  if(ac.state==='suspended')await ac.resume();
-  return ac;
+ if(!ac){const Ctx=window.AudioContext||window.webkitAudioContext;ac=new Ctx();}
+ if(ac.state==='suspended')await ac.resume();
+ return ac;
 }
 async function getBank(key){
-  if(bankCache.has(key))return bankCache.get(key);
-  const ctx=await getAudioCtx();
-  const res=await fetch(ASSET_BASE+'/voice/'+key+'.ogg');
-  if(!res.ok)throw Error('無法讀取語音檔 '+key);
-  const arr=await res.arrayBuffer();
-  const decoded=await ctx.decodeAudioData(arr);
-  bankCache.set(key,decoded);
-  return decoded;
+ if(bankCache.has(key))return bankCache.get(key);
+ const ctx=await getAudioCtx();
+ const res=await fetch(ASSET_BASE+'/voice/'+key+'.ogg');
+ if(!res.ok)throw Error('無法讀取語音檔 '+key);
+ const arr=await res.arrayBuffer();
+ const decoded=await ctx.decodeAudioData(arr);
+ bankCache.set(key,decoded);
+ return decoded;
 }
 function fallbackTTS(text,ticket){
-  return new Promise(done=>{
-    if(!('speechSynthesis' in window)||ticket!==speechID){done();return}
-    window.speechSynthesis.cancel();
-    const u=new SpeechSynthesisUtterance(text);
-    u.lang='zh-TW';
-    u.onend=()=>done();u.onerror=()=>done();
-    window.speechSynthesis.speak(u);
-  });
+ return new Promise(done=>{
+  if(!('speechSynthesis' in window)||ticket!==speechID){done();return}
+  window.speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang='zh-TW';
+  u.onend=()=>done();u.onerror=()=>done();
+  window.speechSynthesis.speak(u);
+ });
 }
 async function playNarrator(parts,spokenText,ticket){
-  if(!voiceInfo){await fallbackTTS(spokenText,ticket);return}
-  try{
-    const ctx=await getAudioCtx();
-    const idx=voiceInfo.parts;
-    const rate=Number(voiceInfo.rate)||24000;
-    const digits='零一二三四五六七八九';
-    let words=parts.map(w=>voiceLookup[voiceKey(w)]||w);
-    if(words.length>=2&&words[words.length-1]==='請問手機號碼是？'){
-      const pair=words.slice(-2).join('，');
-      if(idx[pair])words.splice(-2,2,pair);
-    }
-    if(words.length>6&&words[5].startsWith('含')){
-      const group=words.slice(4,6).join('，');
-      if(idx[group])words.splice(4,2,group);
-    }
-    const segs=[];
-    const bankNames=new Set();
-    for(let i=0;i<words.length;i++){
-      const w=words[i];
-      if(idx[w]){
-        segs.push({kind:'slice',spec:idx[w]});
-        bankNames.add(idx[w][0]);
-      }else if(w&&[...w].every(c=>digits.includes(c))){
-        for(const c of w){
-          if(!idx[c])throw Error('missing');
-          segs.push({kind:'slice',spec:idx[c]});
-          bankNames.add(idx[c][0]);
-        }
-      }else{
-        throw Error('missing:'+w);
-      }
-      if(i<words.length-1){
-        const gapMs=(w.endsWith('日')||w.startsWith('週'))?65:115;
-        segs.push({kind:'gap',ms:gapMs});
-      }
-    }
-    await Promise.all([...bankNames].map(k=>getBank(k)));
-    if(ticket!==speechID)return;
-    const outRate=ctx.sampleRate;
-    const ratio=outRate/rate;
-    const padSamples=Math.round(0.05*outRate);
-    let total=padSamples*2;
-    const resolved=[];
-    for(const s of segs){
-      if(s.kind==='gap'){
-        const g=Math.round(s.ms*outRate/1000);
-        resolved.push({gap:g});total+=g;
-      }else{
-        const [bankKey,start,n]=s.spec;
-        const buf=bankCache.get(bankKey);
-        const ch=buf.getChannelData(0);
-        const a=Math.max(0,Math.min(ch.length,Math.round(start*ratio)));
-        const b=Math.max(a,Math.min(ch.length,Math.round((start+n)*ratio)));
-        resolved.push({ch,a,len:b-a});total+=(b-a);
-      }
-    }
-    const outBuf=ctx.createBuffer(1,total,outRate);
-    const out=outBuf.getChannelData(0);
-    let off=padSamples;
-    for(const r of resolved){
-      if(r.gap){off+=r.gap}
-      else{out.set(r.ch.subarray(r.a,r.a+r.len),off);off+=r.len}
-    }
-    if(ticket!==speechID)return;
-    await new Promise(done=>{
-      const src=ctx.createBufferSource();
-      src.buffer=outBuf;
-      src.connect(ctx.destination);
-      playingNode=src;
-      src.onended=()=>{if(playingNode===src)playingNode=null;done()};
-      src.start();
-    });
-  }catch{
-    if(ticket===speechID)await fallbackTTS(spokenText,ticket);
+ if(!voiceInfo){await fallbackTTS(spokenText,ticket);return}
+ try{
+  const ctx=await getAudioCtx();
+  const idx=voiceInfo.parts;
+  const rate=Number(voiceInfo.rate)||24000;
+  const digits='零一二三四五六七八九';
+  let words=parts.map(w=>voiceLookup[voiceKey(w)]||w);
+  if(words.length>=2&&words[words.length-1]==='請問手機號碼是？'){
+   const pair=words.slice(-2).join('，');
+   if(idx[pair])words.splice(-2,2,pair);
   }
-}
-
-function halt(){
-  speechID++;
-  if(playingAudio){playingAudio.pause();playingAudio=null}
-  if(playingNode){try{playingNode.stop()}catch{}playingNode=null}
-  if('speechSynthesis' in window)try{window.speechSynthesis.cancel()}catch{}
-}
-function playMp3(src){
-  const a=new Audio(src);playingAudio=a;
-  return new Promise((done,fail)=>{a.onended=()=>done(true);a.onpause=()=>done(false);a.onerror=fail;a.play().catch(fail)})
-}
-async function speak(forced=false){
-  halt();const ticket=speechID;if(!state||(!voice&&!forced))return;
-  try{
-    await playNarrator(state.voiceParts||[state.reply],state.spoken||state.reply,ticket);
-  }catch(err){
-    if(ticket===speechID)$('msg').textContent='瀏覽器暫停了自動播放，請按「訂位助手」重播。';
+  if(words.length>6&&words[5].startsWith('含')){
+   const group=words.slice(4,6).join('，');
+   if(idx[group])words.splice(4,2,group);
   }
+  const segs=[];
+  const bankNames=new Set();
+  for(let i=0;i<words.length;i++){
+   const w=words[i];
+   if(idx[w]){
+    segs.push({kind:'slice',spec:idx[w]});
+    bankNames.add(idx[w][0]);
+   }else if(w&&[...w].every(c=>digits.includes(c))){
+    for(const c of w){
+     if(!idx[c])throw Error('missing');
+     segs.push({kind:'slice',spec:idx[c]});
+     bankNames.add(idx[c][0]);
+    }
+   }else{
+    throw Error('missing:'+w);
+   }
+   if(i<words.length-1){
+    const gapMs=(w.endsWith('日')||w.startsWith('週'))?65:115;
+    segs.push({kind:'gap',ms:gapMs});
+   }
+  }
+  await Promise.all([...bankNames].map(k=>getBank(k)));
+  if(ticket!==speechID)return;
+  const outRate=ctx.sampleRate;
+  const ratio=outRate/rate;
+  const padSamples=Math.round(0.05*outRate);
+  let total=padSamples*2;
+  const resolved=[];
+  for(const s of segs){
+   if(s.kind==='gap'){
+    const g=Math.round(s.ms*outRate/1000);
+    resolved.push({gap:g});total+=g;
+   }else{
+    const [bankKey,start,n]=s.spec;
+    const buf=bankCache.get(bankKey);
+    const ch=buf.getChannelData(0);
+    const a=Math.max(0,Math.min(ch.length,Math.round(start*ratio)));
+    const b=Math.max(a,Math.min(ch.length,Math.round((start+n)*ratio)));
+    resolved.push({ch,a,len:b-a});total+=(b-a);
+   }
+  }
+  const outBuf=ctx.createBuffer(1,total,outRate);
+  const out=outBuf.getChannelData(0);
+  let off=padSamples;
+  for(const r of resolved){
+   if(r.gap){off+=r.gap}
+   else{out.set(r.ch.subarray(r.a,r.a+r.len),off);off+=r.len}
+  }
+  if(ticket!==speechID)return;
+  await new Promise(done=>{
+   const src=ctx.createBufferSource();
+   src.buffer=outBuf;
+   src.connect(ctx.destination);
+   playingNode=src;
+   src.onended=()=>{if(playingNode===src)playingNode=null;done()};
+   src.start();
+  });
+ }catch{
+  if(ticket===speechID)await fallbackTTS(spokenText,ticket);
+ }
 }
 
 function status(label){$('miclabel').textContent=label||'點一下麥克風回答'}
+function halt(){
+ speechID++;
+ if(playingAudio){playingAudio.pause();playingAudio=null}
+ if(playingNode){try{playingNode.stop()}catch{}playingNode=null}
+ if('speechSynthesis' in window)try{window.speechSynthesis.cancel()}catch{}
+}
+function audio(src){
+ const a=new Audio(src);playingAudio=a;
+ return new Promise((done,fail)=>{a.onended=()=>done(true);a.onpause=()=>done(false);a.onerror=fail;a.play().catch(fail)})
+}
+async function speak(forced=false){
+ halt();const ticket=speechID;if(!state||(!voice&&!forced))return;
+ try{
+  await playNarrator(state.voiceParts||[state.reply],state.spoken||state.reply,ticket);
+ }catch(err){
+  if(ticket===speechID)$('msg').textContent=err.name==='NotAllowedError'?'瀏覽器暫停了自動播放，請按「訂位助手」重播。':'語音暫時無法播放。'+(err.message||'請按「訂位助手」重播。');
+ }
+}
 function btn(label,send,ico='',cls='outline'){return '<button type="button" class="'+cls+'" data-send="'+safe(send)+'">'+(ico?icon(ico):'')+safe(label)+'</button>'}
 function chiplist(words){return '<div class="chips">'+words.map(w=>btn(w,w,'','chip')).join('')+'</div>'}
 function dateOptions(s){
-  return '<div class="date-opts">'+s.dateChoices.map(w=>btn(w,w,'','chip')).join('')+'</div><p class="actionsnote">您也可以直接說出特定日期</p>'
+ return '<div class="date-opts">'+s.dateChoices.map(w=>btn(w,w,'','chip')).join('')+'</div><p class="actionsnote">您也可以直接說出特定日期</p>'
 }
 function slotGrid(s){
-  if(!s.showSlots||!s.slots.length)return '';
-  const label=s.period==='lunch'?'午餐時段':s.period==='dinner'?'晚餐時段':'用餐時段';
-  let body='<div class="slotblock"><div class="slot-head"><span>'+label+'</span><span class="side">';
-  if(s.period)body+='<button data-send="全部時段">全部時段</button>';
-  if(s.stage!=='day')body+='<button data-send="修改日期">更改日期</button>';
-  body+='</span></div><div class="timegrid" role="group" aria-label="'+label+'">';
-  for(const item of s.slots){
-    const selected=s.data.hour===item.value, recommended=item.value===s.suggest&&item.available;
-    const caption=item.available?(selected?'已選':recommended?'建議':'可訂'):item.reason;
-    body+='<button type="button" class="times '+(recommended?'next':'')+'" aria-pressed="'+selected+'" '+(item.available?'':'disabled')+' data-send="'+item.value+'">'+item.value+'<small>'+caption+'</small></button>'
-  }
-  body+='</div>';
-  if(s.stage==='hour'||s.stage==='full'){
-    body+='<p class="timehint">'+(s.stage==='full'?'您可以說「那就六點半」':'也可以直接說出時間，例如「晚上五點二十」')+'</p>'
-  }
-  return body+'</div>';
+ if(!s.showSlots||!s.slots.length)return '';
+ const label=s.period==='lunch'?'午餐時段':s.period==='dinner'?'晚餐時段':'用餐時段';
+ let body='<div class="slotblock"><div class="slot-head"><span>'+label+'</span><span class="side">';
+ if(s.period)body+='<button data-send="全部時段">全部時段</button>';
+ if(s.stage!=='day')body+='<button data-send="修改日期">更改日期</button>';
+ body+='</span></div><div class="timegrid" role="group" aria-label="'+label+'">';
+ for(const item of s.slots){
+  const selected=s.data.hour===item.value, recommended=item.value===s.suggest&&item.available;
+  const caption=item.available?(selected?'已選':recommended?'建議':'可訂'):item.reason;
+  body+='<button type="button" class="times '+(recommended?'next':'')+'" aria-pressed="'+selected+'" '+(item.available?'':'disabled')+' data-send="'+item.value+'">'+item.value+'<small>'+caption+'</small></button>'
+ }
+ body+='</div>';
+ if(s.stage==='hour'||s.stage==='full'){
+  body+='<p class="timehint">'+(s.stage==='full'?'您可以說「那就六點半」':'也可以直接說出時間，例如「晚上五點二十」')+'</p>'
+ }
+ return body+'</div>';
 }
 function actions(s){
-  const stage=s.stage,d=s.data;
-  if(stage==='start')return '<div class="guide"><small>您可以說</small><b>「我想訂明天晚上六點，四位，想坐靠窗。」</b></div><h3 class="date-title">選擇用餐日期</h3>'+dateOptions(s);
-  if(stage==='day')return dateOptions(s);
-  if(stage==='hour'||stage==='full')return '';
-  if(stage==='chair'){
-    const count=Math.max(1,d.children>0?d.children:(d.party||8));
-    let options=btn('不用','不用','','chip');
-    for(let i=1;i<=count;i++)options+=btn(i+' 張','需要'+i+'張','','chip');
-    return '<h3>兒童座椅</h3><div class="chairs">'+options+'</div><p class="sub">兒童座椅不另計入用餐人數</p>'
-  }
-  if(stage==='adults'||stage==='kids')return chiplist(Array.from({length:8},(_,i)=>(i+1)+'位'));
-  if(stage==='name')return '<div class="guide"><small>請說出您的姓氏</small><b>例如「我姓林，雙木林」或「耳東陳」。</b></div><p class="sub">稱呼可更正，也可以直接說「林小姐」。</p>';
-  if(stage==='phone')return '<h3>'+icon('phone')+' 手機號碼</h3><form class="phone" id="phoneForm"><input id="mobile" aria-label="手機號碼" inputmode="numeric" autocomplete="off" maxlength="16" placeholder="09__  ___  ___"><button class="solid">送出</button></form><p class="sub">請說出 09 開頭的 10 碼手機號碼</p><p class="sub"><button data-send="修改稱呼">更正稱呼</button></p>';
-  if(stage==='review')return '<div class="pair">'+btn('修改資料','修改資料','edit')+btn('確認訂位','確認訂位','check','solid')+'</div><p class="tips">您可以說「對」、「沒錯」或「正確」</p>';
-  if(stage==='success')return '<div class="pair">'+btn('查詢訂位','查詢訂位','query')+btn('取消訂位','取消訂位','x')+'</div><p class="sub">這筆訂位只保留在本次試用。 <button id="doneSurvey">填寫試用回饋</button></p>';
-  if(stage==='cancel')return '<div class="pair">'+btn('保留訂位','保留訂位','check','solid')+btn('確認取消','確認取消','x')+'</div>';
-  if(stage==='canceled')return '<div class="pair">'+btn('重新開始','重新開始','redo','solid')+'</div>';
-  if(stage==='edit')return chiplist(editWords.map(x=>'修改'+x).concat('修改稱呼',d.children?['修改兒童座椅']:[]));
-  if(stage==='title')return chiplist(['先生','小姐','不指定']);
-  if(stage==='party')return chiplist(['1位','2位','3位','4位','5位','6位','7位','8位']);
-  if(stage==='seat')return '<div class="seats">'+s.seatChoices.map(x=>btn(x,x,'','chip')).join('')+'</div>';
-  return '';
+ const stage=s.stage,d=s.data;
+ if(stage==='start')return '<div class="guide"><small>您可以說</small><b>「我想訂明天晚上六點，四位，想坐靠窗。」</b></div><h3 class="date-title">選擇用餐日期</h3>'+dateOptions(s);
+ if(stage==='day')return dateOptions(s);
+ if(stage==='hour'||stage==='full')return '';
+ if(stage==='chair'){
+  const count=Math.max(1,d.children>0?d.children:(d.party||8));
+  let options=btn('不用','不用','','chip');
+  for(let i=1;i<=count;i++)options+=btn(i+' 張','需要'+i+'張','','chip');
+  return '<h3>兒童座椅</h3><div class="chairs">'+options+'</div><p class="sub">兒童座椅不另計入用餐人數</p>'
+ }
+ if(stage==='adults'||stage==='kids')return chiplist(Array.from({length:8},(_,i)=>(i+1)+'位'));
+ if(stage==='name')return '<div class="guide"><small>請說出您的姓氏</small><b>例如「我姓林，雙木林」或「耳東陳」。</b></div><p class="sub">稱呼可更正，也可以直接說「林小姐」。</p>';
+ if(stage==='phone')return '<h3>'+icon('phone')+' 手機號碼</h3><form class="phone" id="phoneForm"><input id="mobile" aria-label="手機號碼" inputmode="numeric" autocomplete="off" maxlength="16" placeholder="09__  ___  ___"><button class="solid">送出</button></form><p class="sub">請說出 09 開頭的 10 碼手機號碼</p><p class="sub"><button data-send="修改稱呼">更正稱呼</button></p>';
+ if(stage==='review')return '<div class="pair">'+btn('修改資料','修改資料','edit')+btn('確認訂位','確認訂位','check','solid')+'</div><p class="tips">您可以說「對」、「沒錯」或「正確」</p>';
+ if(stage==='success')return '<div class="pair">'+btn('查詢訂位','查詢訂位','query')+btn('取消訂位','取消訂位','x')+'</div><p class="sub">這筆訂位只保留在本次試用。 <button id="doneSurvey">填寫試用回饋</button></p>';
+ if(stage==='cancel')return '<div class="pair">'+btn('保留訂位','保留訂位','check','solid')+btn('確認取消','確認取消','x')+'</div>';
+ if(stage==='canceled')return '<div class="pair">'+btn('重新開始','重新開始','redo','solid')+'</div>';
+ if(stage==='edit')return chiplist(editWords.map(x=>'修改'+x).concat('修改稱呼',d.children?['修改兒童座椅']:[]));
+ if(stage==='title')return chiplist(['先生','小姐','不指定']);
+ if(stage==='party')return chiplist(['1位','2位','3位','4位','5位','6位','7位','8位']);
+ if(stage==='seat')return '<div class="seats">'+s.seatChoices.map(x=>btn(x,x,'','chip')).join('')+'</div>';
+ return '';
 }
-
 function render(s,mode='new',ms=null){
-  state=s;
-  $('heardTag').textContent=({text:'鍵盤輸入',button:'您的選擇',clip:'範例辨識'})[mode]||'您剛才說';
-  $('transcript').className=s.last?'':'empty';
-  $('transcript').textContent=(s.last||'').replace(/[,!?]/g,c=>({',':'，','!':'！','?':'？'}[c])).replace(/[.]+$/,'。')||(s.error?'未收到有效語音':'請說出用餐日期、時間、人數與座位偏好');
-  $('elapsed').textContent=ms==null?'':'瀏覽器語音 · '+(ms/1000).toFixed(2)+' 秒';
-  $('dateEcho').textContent=s.dateEcho||'';
-  $('assistant').classList.toggle('warn',s.error);
-  $('reply').textContent=s.reply;
-  $('reply').classList.toggle('long',s.reply.length>35);
-  $('badge').textContent=s.label;
-  $('badge').classList.toggle('ok',s.stage==='success');
-  $('title').textContent=s.stage==='success'?'訂位成功':'訂位明細';
-  $('badge').hidden=s.stage==='success';
-  $('code').hidden=!s.code||s.stage==='canceled';
-  $('code').innerHTML='訂位編號<b>'+safe(s.code)+'</b>';
-  const data=s.data;
-  $('detailsList').innerHTML=KEYS.map((k,i)=>{
-    let x=k==='name'?s.customer:k==='party'?data.partyLabel:data[k];
-    let active=s.stage===k||(s.stage==='full'&&k==='hour')||(['chair','adults','kids'].includes(s.stage)&&k==='party');
-    if((k==='phone'&&s.stage==='phone')||(!x&&['full','hour','name','phone','party','day','seat','chair','adults','kids','title'].includes(s.stage)&&!active))return '';
-    const pen=x&&!['success','canceled','cancel'].includes(s.stage)&&((k==='name'&&s.stage==='phone')||s.stage==='edit');
-    return '<div class="row '+(k==='party'?'partyrow ':'')+(active?'focus':'')+'">'+icon(k)+'<span>'+labels[i]+'</span><strong class="'+(x?'':'unset')+'">'+(x?safe(x):(active?'請回答':'尚未填寫'))+'</strong>'+(pen?'<button aria-label="修改'+editWords[i]+'" data-send="修改'+editWords[i]+'">'+icon('edit')+'</button>':'')+'</div>'
-  }).join('');
-  document.querySelector('.details').classList.toggle('hasGrid',s.showSlots);
-  $('actions').innerHTML=slotGrid(s)+actions(s);
-  if($('phoneForm'))$('phoneForm').onsubmit=e=>{e.preventDefault();submitInput('text',$('mobile').value)};
-  if($('doneSurvey'))$('doneSurvey').onclick=survey;
-  status(s.stage==='start'?'點一下麥克風說話':s.stage==='success'?'點一下麥克風查詢或取消':'點一下麥克風回答');
+ state=s;
+ $('heardTag').textContent=({text:'鍵盤輸入',button:'您的選擇',clip:'範例辨識'})[mode]||'您剛才說';
+ $('transcript').className=s.last?'':'empty';
+ $('transcript').textContent=(s.last||'').replace(/[,!?]/g,c=>({',':'，','!':'！','?':'？'}[c])).replace(/[.]+$/,'。')||(s.error?'未收到有效語音':'請說出用餐日期、時間、人數與座位偏好');
+ $('elapsed').textContent=ms==null?'':'語音辨識 · '+(ms/1000).toFixed(2)+' 秒';
+ $('dateEcho').textContent=s.dateEcho||'';
+ $('assistant').classList.toggle('warn',s.error);$('reply').textContent=s.reply;$('reply').classList.toggle('long',s.reply.length>35);
+ $('badge').textContent=s.label;$('badge').classList.toggle('ok',s.stage==='success');
+ $('title').textContent=s.stage==='success'?'訂位成功':'訂位明細';
+ $('badge').hidden=s.stage==='success';$('code').hidden=!s.code||s.stage==='canceled';$('code').innerHTML='訂位編號<b>'+safe(s.code)+'</b>';
+ const data=s.data;
+ $('detailsList').innerHTML=KEYS.map((k,i)=>{
+  let x=k==='name'?s.customer:k==='party'?data.partyLabel:data[k], active=s.stage===k||s.stage==='full'&&k==='hour'||['chair','adults','kids'].includes(s.stage)&&k==='party';
+  if(k==='phone'&&s.stage==='phone'||!x&&['full','hour','name','phone','party','day','seat','chair','adults','kids','title'].includes(s.stage)&&!active)return '';
+  const pen=x&&!['success','canceled','cancel'].includes(s.stage)&&((k==='name'&&s.stage==='phone')||s.stage==='edit');
+  return '<div class="row '+(k==='party'?'partyrow ':'')+(active?'focus':'')+'">'+icon(k)+'<span>'+labels[i]+'</span><strong class="'+(x?'':'unset')+'">'+(x?safe(x):(active?'請回答':'尚未填寫'))+'</strong>'+(pen?'<button aria-label="修改'+editWords[i]+'" data-send="修改'+editWords[i]+'">'+icon('edit')+'</button>':'')+'</div>'
+ }).join('');
+ document.querySelector('.details').classList.toggle('hasGrid',s.showSlots);
+ $('actions').innerHTML=slotGrid(s)+actions(s);
+ if($('phoneForm'))$('phoneForm').onsubmit=e=>{e.preventDefault();send('text',$('mobile').value)};
+ if($('doneSurvey'))$('doneSurvey').onclick=survey;
+ status(s.stage==='start'?'點一下麥克風說話':s.stage==='success'?'點一下麥克風查詢或取消':'點一下麥克風回答');
 }
-
-function lock(v){
-  busy=v;
-  $('mic').disabled=v&&!recording;
-  document.querySelectorAll('#typebox button,#samples,#reset,#benchBtn,#keyboard,#feedback,#prefs,#replay').forEach(el=>el.disabled=v);
-  $('actions').style.pointerEvents=v?'none':'';
-}
-
-function submitInput(kind,text,ms=null){
-  if(busy||recording)return;
-  halt();$('msg').textContent='';
-  booking.submit(text,'',kind);
-  render(booking.state(),kind,ms);
-  $('typed').value='';
-  first=false;
-  speak();
-}
-
-function reset(){
-  if(recording&&activeRec)try{activeRec.stop()}catch{}
-  halt();
-  $('typebox').hidden=true;
-  $('msg').textContent='';
-  first=true;
+function lock(v){busy=v;$('mic').disabled=v&&!recording;document.querySelectorAll('#typebox button,#samples,#reset,#collect,#keyboard,#feedback,#prefs,#replay').forEach(el=>el.disabled=v);$('actions').style.pointerEvents=v?'none':''}
+function send(kind,text='',ms=null){
+ if(busy||recording)return;
+ halt();$('msg').textContent='';
+ if(kind==='new'){
+  if(take.active)toggleCapture(false);
   booking=new HeguangBooking.Booking();
   render(booking.state(),'new',null);
+  $('typed').value='';
+  return;
+ }
+ if(kind==='mic'&&take.active){
+  if(text){
+   take.items.push({text,ms,time:new Date().toISOString()});
+   paintCapture({active:true,batch:take.batch,count:take.items.length,items:take.items});
+  }else{
+   paintCapture(take,'本次未收到有效語音，沒有新增錄音。');
+  }
+ }
+ booking.submit(text,'',kind);
+ if(booking.stage==='start'&&booking.turns===0&&take.active)toggleCapture(false);
+ render(booking.state(),kind,ms);
+ $('typed').value='';
+ first=false;
+ speak();
 }
-
-document.addEventListener('click',e=>{
-  const b=e.target.closest('[data-send]');
-  if(!b||b.disabled)return;
-  if($('panel').open)$('panel').close();
-  if(b.dataset.send==='重新開始')reset();
-  else submitInput('button',b.dataset.send);
-});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-send]');if(!b||b.disabled)return;if($('panel').open)$('panel').close();if(b.dataset.send==='重新開始')reset();else send('button',b.dataset.send)});
 $('keyboard').onclick=()=>{$('typebox').hidden=!$('typebox').hidden;if(!$('typebox').hidden)$('typed').focus()};
-$('typebox').onsubmit=e=>{e.preventDefault();if($('typed').value.trim())submitInput('text',$('typed').value.trim())};
+$('typebox').onsubmit=e=>{e.preventDefault();if($('typed').value.trim())send('text',$('typed').value.trim())};
 $('voice').onclick=()=>{voice=!voice;$('voice').setAttribute('aria-checked',voice);halt();if(voice&&!recording&&!busy)speak()};
 $('replay').onclick=()=>speak(true);
+function reset(){if(recording&&activeRec)try{activeRec.stop()}catch{}halt();$('typebox').hidden=true;first=true;send('new')}
 $('reset').onclick=reset;
 
-// 麥克風收音（使用瀏覽器內建 Web Speech API zh-TW）
 async function microphone(){
-  if(recording){
-    if(activeRec)try{activeRec.stop()}catch{}
-    return;
-  }
-  if(busy)return;
-  halt();$('msg').textContent='';
-  if(!SpeechRec){
-    $('msg').textContent='此瀏覽器不支援網頁即時語音辨識。建議使用 Chrome 或 Edge 開啟，或直接點選下方「語音範例」、「鍵盤輸入」及右側按鈕體驗。';
-    $('typebox').hidden=false;$('typed').focus();
-    return;
-  }
-  lock(true);
-  try{
-    if(first&&voice){
-      status('正在播放開場白…');
-      await Promise.race([speak(),new Promise(r=>setTimeout(r,3500))]);
-      halt();
-    }
-    first=false;
-    const rec=new SpeechRec();
-    rec.lang='zh-TW';
-    rec.interimResults=true;
-    rec.continuous=false;
-    rec.maxAlternatives=1;
-    activeRec=rec;
-    let finalText='',interimText='',startedAt=performance.now(),handled=false;
-
-    const finish=(errMsg)=>{
-      if(handled)return;handled=true;
-      recording=false;activeRec=null;
-      $('speecharea').classList.remove('listening');
-      $('mic').classList.remove('active');
-      $('mic').innerHTML=icon('mic');
-      lock(false);
-      if(errMsg){
-        $('msg').textContent=errMsg;
-        status('點一下麥克風重試');
-        return;
-      }
-      const heard=(finalText||interimText).trim();
-      const ms=Math.round(performance.now()-startedAt);
-      submitInput('mic',heard,heard?ms:null);
-    };
-
-    rec.onstart=()=>{
-      recording=true;startedAt=performance.now();
-      $('mic').disabled=false;
-      $('mic').classList.add('active');
-      $('mic').innerHTML=icon('stop');
-      $('speecharea').classList.add('listening');
-      status('正在聆聽，說完請稍候或按下停止');
-    };
-    rec.onresult=e=>{
-      finalText='';interimText='';
-      for(let i=0;i<e.results.length;i++){
-        const seg=e.results[i][0].transcript;
-        if(e.results[i].isFinal)finalText+=seg;else interimText+=seg;
-      }
-      const preview=(finalText||interimText).trim();
-      if(preview){$('transcript').className='';$('transcript').textContent=preview}
-    };
-    rec.onerror=e=>{
-      if(e.error==='not-allowed'||e.error==='service-not-allowed'){
-        finish('無法啟用麥克風，請允許瀏覽器使用麥克風權限，或改用「鍵盤輸入」與「語音範例」。');
-      }else if(e.error==='no-speech'){
-        finish('');
-      }else{
-        finish('語音辨識中斷（'+e.error+'），請再按一次麥克風，或改用「鍵盤輸入」與「語音範例」。');
-      }
-    };
-    rec.onend=()=>finish('');
-    rec.start();
-  }catch(e){
-    recording=false;activeRec=null;lock(false);
-    status('點一下麥克風重試');
-    $('msg').textContent='無法啟用麥克風，請確認瀏覽器權限，也可以改用「鍵盤輸入」或「語音範例」。';
-  }
+ if(recording){if(activeRec)try{activeRec.stop()}catch{}return}
+ if(busy)return;
+ halt();$('msg').textContent='';
+ if(!SpeechRec){$('msg').textContent='此瀏覽器不支援網頁語音辨識，建議使用 Chrome / Edge 開啟，或改用鍵盤與語音範例。';return}
+ lock(true);
+ try{
+  if(first&&voice){status('正在播放開場白…');await Promise.race([speak(),new Promise(r=>setTimeout(r,4200))]);halt()}
+  first=false;
+  const rec=new SpeechRec();
+  rec.lang='zh-TW';
+  rec.interimResults=true;
+  rec.continuous=false;
+  rec.maxAlternatives=1;
+  activeRec=rec;
+  let finalText='',interimText='',startedAt=performance.now(),handled=false;
+  const finish=(errMsg)=>{
+   if(handled)return;handled=true;
+   recording=false;activeRec=null;
+   $('speecharea').classList.remove('listening');$('mic').classList.remove('active');$('mic').innerHTML=icon('mic');lock(false);
+   if(errMsg){$('msg').textContent=errMsg;status('點一下麥克風重試');return}
+   const heard=(finalText||interimText).trim();
+   const ms=Math.round(performance.now()-startedAt);
+   send('mic',heard,heard?ms:null);
+  };
+  rec.onstart=()=>{
+   recording=true;startedAt=performance.now();
+   $('mic').disabled=false;$('mic').classList.add('active');$('mic').innerHTML=icon('stop');$('speecharea').classList.add('listening');
+   status('正在聆聽，說完請稍候或按下停止');
+  };
+  rec.onresult=e=>{
+   finalText='';interimText='';
+   for(let i=0;i<e.results.length;i++){
+    const seg=e.results[i][0].transcript;
+    if(e.results[i].isFinal)finalText+=seg;else interimText+=seg;
+   }
+   const preview=(finalText||interimText).trim();
+   if(preview){$('transcript').className='';$('transcript').textContent=preview}
+  };
+  rec.onerror=e=>{
+   if(e.error==='not-allowed'||e.error==='service-not-allowed')finish('無法啟用麥克風。請確認已授權瀏覽器並選對輸入裝置，也可以改用鍵盤或語音範例。');
+   else if(e.error==='no-speech')finish('');
+   else finish('無法啟用麥克風（'+e.error+'），請重試或改用鍵盤、語音範例。');
+  };
+  rec.onend=()=>finish('');
+  rec.start();
+ }catch(e){lock(false);recording=false;activeRec=null;status('點一下麥克風重試');$('msg').textContent='無法啟用麥克風。請確認已授權瀏覽器並選對輸入裝置，也可以改用鍵盤或語音範例。'}
 }
 $('mic').onclick=microphone;
-
-function openPanel(title,content){
-  $('alert').textContent='';
-  $('popTitle').textContent=title;
-  $('pop').innerHTML=content;
-  if(!$('panel').open)$('panel').showModal();
-}
+function openPanel(title,content){$('alert').textContent='';$('popTitle').textContent=title;$('pop').innerHTML=content;if(!$('panel').open)$('panel').showModal()}
 $('close').onclick=()=>$('panel').close();
-
 $('samples').onclick=()=>{
-  openPanel('試聽語音範例','<p>這些是本專案錄製的 16 句台灣中文合成語音。播放後會直接將語句送入訂位引擎並播報 HsiaoChen 助手語音。</p><label for="clip">選擇語句</label><select id="clip">'+availableClips.map(c=>'<option value="'+c.id+'">'+c.id+'　'+safe(c.text)+'</option>').join('')+'</select><p>建議依序試用 Q01 至 Q05。若明天是週一，先改選其他營業日。</p><div class="pair"><button class="solid" id="playSample">'+icon('play')+'播放並訂位</button></div>');
-  $('clip').value=({start:'Q01',full:'Q02',name:'Q03',phone:'Q04',review:'Q05',success:'Q14'})[state.stage]||'Q01';
-  $('playSample').onclick=async()=>{
-    const code=$('clip').value;
-    const item=availableClips.find(c=>c.id===code);
-    $('panel').close();halt();lock(true);
-    status('正在播放範例 '+code+'…');
-    try{await playMp3(ASSET_BASE+'/clips/'+code+'.mp3')}catch{}
-    lock(false);
-    if(item)submitInput('clip',item.text);
-  };
+ openPanel('試聽語音範例','<p>這些是合成語音。播放後，系統會用辨識文字更新訂位並播報助手語音。</p><label for="clip">選擇語句</label><select id="clip">'+availableClips.map(c=>'<option value="'+c.id+'">'+c.id+'　'+safe(c.text)+'</option>').join('')+'</select><p>建議依序試用 Q01 至 Q05。若明天是週一，先改選其他營業日。</p><div class="pair"><button class="solid" id="playSample">'+icon('play')+'播放並辨識</button></div>');
+ $('clip').value=({start:'Q01',full:'Q02',name:'Q03',phone:'Q04',review:'Q05',success:'Q14'})[state.stage]||'Q01';
+ $('playSample').onclick=async()=>{
+  const code=$('clip').value;const item=availableClips.find(c=>c.id===code);
+  $('panel').close();halt();lock(true);
+  status('正在播放範例 '+code+'…');
+  try{await audio(ASSET_BASE+'/clips/'+code+'.mp3')}catch{}
+  lock(false);
+  if(item)send('clip',item.text);
+ }
 };
-
-function parseCsv(text){
-  const lines=text.trim().split(/\r?\n/);
-  if(lines.length<2)return [];
-  const head=lines[0].split(',');
-  return lines.slice(1).map(line=>{
-    const vals=line.split(',');
-    const obj={};head.forEach((h,i)=>obj[h]=vals[i]);return obj;
-  });
-}
-function benchTableHtml(rows){
-  if(!rows.length)return '<p>暫無數據</p>';
-  return '<table class="bench-table"><thead><tr><th>模型</th><th>句數／次數</th><th>整句正確率</th><th>字元錯誤率 CER</th><th>中位數秒數</th></tr></thead><tbody>'+
-    rows.map(r=>'<tr><td>'+safe(r.model)+'</td><td>'+safe(r.files)+' 句 / '+safe(r.trials)+' 次</td><td>'+Number(r.exact_pct).toFixed(1)+'%</td><td>'+Number(r.cer_pct).toFixed(2)+'%</td><td>'+(Number(r.median_ms)/1000).toFixed(2)+' 秒</td></tr>').join('')+
-    '</tbody></table>';
-}
-
-$('benchBtn').onclick=async()=>{
-  openPanel('Whisper 辨識實測結果','<p>載入實測數據中…</p>');
-  try{
-    const [refRes,micRes]=await Promise.all([
-      fetch('Heguang_files_v3/results/reference/summary.csv'),
-      fetch('Heguang_files_v3/results/microphone/20261214-133943-73811fd6/4ac21d4eccdfd61f/summary.csv')
-    ]);
-    const refRows=refRes.ok?parseCsv(await refRes.text()):[];
-    const micRows=micRes.ok?parseCsv(await micRes.text()):[];
-    $('pop').innerHTML=
-      '<p>以下為本專案在 Python 本機以 <b>faster-whisper</b>（tiny、base、small）各測三輪的實測結果。</p>'+
-      '<h3 class="bench-h3">1. 合成語音基準（Q01–Q16，共 144 次）</h3>'+benchTableHtml(refRows)+
-      '<h3 class="bench-h3">2. 真人麥克風實測（11 句，共 33 次）</h3>'+benchTableHtml(micRows)+
-      '<p style="font-size:14px">說明：此 GitHub Pages 線上版使用瀏覽器內建語音辨識（zh-TW）以便零安裝即時試玩；如需離線執行 Whisper 模型重測或錄音實驗，請下載 GitHub 內的 <code>Heguang_Whisper_Start.ipynb</code> 於本機執行。</p>';
-  }catch{
-    $('pop').innerHTML='<p>無法載入實測 CSV 檔案。</p>';
-  }
-};
-
 $('prefs').onclick=()=>{
-  openPanel('設定與操作說明',
-    '<p><b>線上互動版說明</b>：此頁部署於 GitHub Pages，不需安裝 Python 即可直接體驗禾光洋食訂位流程、16 句語音範例與 <b>zh-TW-HsiaoChenNeural</b> 助手語音播報。</p>'+
-    '<p><b>麥克風收音</b>：使用瀏覽器內建的繁體中文語音辨識（建議使用 Chrome 或 Edge）。也可以隨時按右下角「鍵盤輸入」、左下角「語音範例」或右側快速按鈕操作。</p>'+
-    '<p><b>課堂示範提醒</b>：本系統不會送出真實訂位，請全程使用虛構姓氏與範例電話 <code>0912-345-678</code>。</p>'+
-    '<p><b>完整離線版</b>：若要在本機執行 Whisper（tiny / base / small）模型與錄音校正實驗，請至 <a href="https://github.com/evelyn35075/Heguang_v3_Share" target="_blank" rel="noreferrer">GitHub 專案頁</a> 下載 Notebook。</p>'
-  );
+ openPanel('設定與操作說明','<label class="check"><input type="checkbox" id="pitch" '+(allowHint?'checked':'')+'>依聲音估計稱呼</label><p>系統只用聲音的基頻建議先生或小姐，可能猜錯。關閉時會先使用姓氏，也可以說出偏好的稱呼。</p><p>點麥克風開始說話，停頓一秒會自動送出，每次最長 15 秒。初次下載模型時可先用鍵盤測試。</p><p>所有訂位回覆都由本專案的 HsiaoChen 台灣女聲播報。請只用範例手機 0912-345-678。</p><p>「開始收集實驗錄音」預設關閉。完整本機 Whisper 模型（tiny、base、small）與錄音校正實驗，請下載本專案於本機 Jupyter Notebook 執行。</p>');
+ $('pitch').onchange=e=>allowHint=e.target.checked;
 };
-
 function survey(){
-  halt();
-  const list=readStoredFeedback();
-  const dim=['辨識正確性','回應速度','畫面清楚度','操作容易度'];
-  const opts=Array.from({length:30},(_,i)=>'P'+String(i+1).padStart(2,'0'));
-  openPanel('試用回饋','<p>請完成一次訂位體驗後填寫匿名回饋。1 分表示非常不滿意，5 分表示非常滿意。</p><label for="pid">匿名代號</label><select id="pid">'+opts.map(p=>'<option>'+p+'</option>').join('')+'</select><div class="scores">'+dim.map((name,i)=>'<div class="row"><label for="sc'+i+'">'+name+'</label><select id="sc'+i+'"><option value="">請選擇</option>'+[1,2,3,4,5].map(x=>'<option value="'+x+'">'+x+' 分</option>').join('')+'</select></div>').join('')+'</div><label for="note">哪裡好用？最希望改善哪一步？</label><textarea id="note" rows="2" maxlength="300" placeholder="請勿填入姓名、電話等個人資料"></textarea><label class="check"><input id="agree" type="checkbox">我已親自試用，同意將這份匿名回饋用於課堂分析。</label><div class="pair"><button id="save" class="solid">送出回饋</button></div><p class="sub">本瀏覽器已暫存 '+list.length+' 份回饋。</p>');
-  $('pid').value=opts[Math.min(list.length,29)];
-  $('save').onclick=()=>{
-    const scores=dim.map((_,i)=>Number($('sc'+i).value));
-    if(scores.some(s=>!(s>=1&&s<=5))){$('alert').textContent='請幫四個項目都選擇 1 到 5 分。';return}
-    if(!$('agree').checked){$('alert').textContent='請勾選同意條款後再送出。';return}
-    const count=saveStoredFeedback({
-      id:$('pid').value,scores,note:$('note').value.trim(),
-      complete:state.complete,turns:state.turns,time:new Date().toISOString()
-    });
-    openPanel('謝謝您的回饋','<p>匿名回饋已保存在這個瀏覽器（共 '+count+' 份）。</p><div class="pair"><button id="next" class="solid">下一位試用</button></div>');
-    $('next').onclick=()=>{$('panel').close();reset()};
-  };
+ halt();
+ tally=readStoredFeedback().length;
+ const dim=['辨識正確性','回應速度','畫面清楚度','操作容易度'];
+ const opts=Array.from({length:30},(_,i)=>'P'+String(i+1).padStart(2,'0'));
+ openPanel('試用回饋','<p>請兩位不同的試用者各自完成一次語音訂位。第二位開始前請按「重新開始」。若無法完成，也請記下遇到的困難。</p><label for="pid">匿名代號</label><select id="pid">'+opts.map(p=>'<option>'+p+'</option>').join('')+'</select><p>1 分表示非常不滿意，5 分表示非常滿意。</p><div class="scores">'+dim.map((name,i)=>'<div class="row"><label for="sc'+i+'">'+name+'</label><select id="sc'+i+'"><option value="">請選擇</option>'+[1,2,3,4,5].map(x=>'<option value="'+x+'">'+x+' 分</option>').join('')+'</select></div>').join('')+'</div><label for="note">哪裡好用？最希望改善哪一步？</label><textarea id="note" rows="2" maxlength="300" placeholder="請勿填入姓名、電話等個人資料"></textarea><label class="check"><input type="checkbox" id="agree">我已親自試用，同意將這份匿名回饋用於課堂分析。</label><div class="pair"><button id="save" class="solid">送出回饋</button></div><p class="sub">已收到 '+tally+' 份回饋，儲存在這台電腦。</p>');
+ $('pid').value=opts[Math.min(tally,29)];
+ $('save').onclick=()=>{
+  $('save').disabled=true;
+  const scores=dim.map((_,i)=>Number($('sc'+i).value));
+  if(scores.some(s=>!(s>=1&&s<=5))){$('alert').textContent='請為每一個項目選擇 1 到 5 分。';$('save').disabled=false;return}
+  if(!$('agree').checked){$('alert').textContent='請先勾選同意事項再送出。';$('save').disabled=false;return}
+  tally=saveStoredFeedback({id:$('pid').value,scores,note:$('note').value.trim(),agree:true,complete:state.complete,turns:state.turns,time:new Date().toISOString()});
+  openPanel('謝謝您的回饋','<p>匿名回饋已儲存在這台電腦。</p><div class="pair"><button id="next" class="solid">下一位試用</button></div>');
+  $('next').onclick=()=>{$('panel').close();reset()}
+ }
 }
 $('feedback').onclick=survey;
 
-// 初始化載入素材與畫面
 (async function init(){
-  render(booking.state(),'new',null);
-  try{
-    const res=await fetch(ASSET_BASE+'/test.json');
-    if(res.ok)availableClips=await res.json();
-  }catch{}
-  await loadVoiceIndex();
-  $('lamp').classList.add('on');
-  $('modeltext').textContent=SpeechRec
-    ?'線上互動版（瀏覽器語音 zh-TW）· 已就緒'
-    :'線上互動版（鍵盤／語音範例模式）· 已就緒';
+ tally=readStoredFeedback().length;
+ send('new');
+ try{
+  const res=await fetch(ASSET_BASE+'/test.json');
+  if(res.ok)availableClips=await res.json();
+ }catch{}
+ await loadVoiceIndex();
+ $('lamp').classList.add('on');
+ $('modeltext').textContent=SpeechRec?'線上語音（zh-TW） · 已就緒':'線上模式（鍵盤／範例） · 已就緒';
 })();
-</script>
-</body>
-</html>
+</script></body></html>
