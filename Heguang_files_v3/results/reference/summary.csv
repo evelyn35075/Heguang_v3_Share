@@ -1,0 +1,4 @@
+﻿model,files,trials,correct,exact_pct,errors,characters,cer_pct,mean_ms,median_ms,p95_ms
+tiny,16,48,18,37.5,60,312,19.23,358.3,310.5,724.4
+base,16,48,24,50.0,42,312,13.46,556.4,491.0,953.2
+small,16,48,27,56.25,21,312,6.73,1660.8,1506.5,3171.6

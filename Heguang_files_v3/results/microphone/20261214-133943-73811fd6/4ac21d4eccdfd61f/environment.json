@@ -1,0 +1,97 @@
+{
+  "protocol": 3,
+  "host_hash": "3e9cd5a678470129ce26d4bce2dda7d982b7246b497baf2bbb83b8ca63879751",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "threads": 4,
+  "device": "cpu",
+  "compute": "int8",
+  "beam": 1,
+  "minimum_window_seconds": 8,
+  "temperature": 0,
+  "language": "zh",
+  "packages": {
+    "numpy": "2.0.2",
+    "av": "15.1.0",
+    "ctranslate2": "4.9.3",
+    "faster-whisper": "1.2.1",
+    "opencc-python-reimplemented": "0.1.7"
+  },
+  "python": "3.9.25",
+  "seed": 42,
+  "start": "2026-12-14T13:45:04+08:00",
+  "repeats": 3,
+  "items": [
+    {
+      "id": "H001",
+      "voice": "mic",
+      "text": "我想訂明天晚上六點四位",
+      "sha256": "2c399f9dcb8f7f9f0a5a978adab4fce4434414a2f9becb403762202c33356f9a"
+    },
+    {
+      "id": "H002",
+      "voice": "mic",
+      "text": "沒有特別偏好，對，沒有特別偏好。",
+      "sha256": "8d85d9b618b6f88ce75a380deda733438962f100c758316c196ec396d7dda6eb"
+    },
+    {
+      "id": "H003",
+      "voice": "mic",
+      "text": "對座位沒有特別偏好。",
+      "sha256": "49eaebf795f96388d6ab1ed05827dc9d9c522b07df851d98cfbe21b5662d4086"
+    },
+    {
+      "id": "H004",
+      "voice": "mic",
+      "text": "坐哪邊都可以。",
+      "sha256": "7cb1d773016b5b7b4ac12f26617e0a37755bac1503917c79748a64ce9856dc36"
+    },
+    {
+      "id": "H005",
+      "voice": "mic",
+      "text": "我姓李",
+      "sha256": "7e7cc80ed569e38658b1ece793bf89f6b610cd3477313eca2bbebee64e2c9d61"
+    },
+    {
+      "id": "H006",
+      "voice": "mic",
+      "text": "0910123456",
+      "sha256": "99f6e5d44f2b96892ec38d10a0af2fbbc39af3b60318e55861f5be5b0fcf2976"
+    },
+    {
+      "id": "H007",
+      "voice": "mic",
+      "text": "對都正確",
+      "sha256": "142e8f7f5e6356c1e1924cf672e759cd728b850466e00453ad24104b67db2d87"
+    },
+    {
+      "id": "H008",
+      "voice": "mic",
+      "text": "對",
+      "sha256": "b2f68ad202c5145e34d6adb7cf5c6747e4d0227d9982f40b9356e36e7874c96f"
+    },
+    {
+      "id": "H009",
+      "voice": "mic",
+      "text": "可以幫我查詢訂位嗎？",
+      "sha256": "65f201718b288d58b5b712af03f90f434c28386acc20b8146fdf22ebda9235ee"
+    },
+    {
+      "id": "H010",
+      "voice": "mic",
+      "text": "當我取消明天的訂位。",
+      "sha256": "507494a66b506b78d94e6cd293b53548564ecf7833285287e79fadb20ddffa26"
+    },
+    {
+      "id": "H011",
+      "voice": "mic",
+      "text": "取消明天的訂位。",
+      "sha256": "626870163e6cc2a96a5c5db2591603cbbb20219dc4662621a9c99286685ab5e7"
+    }
+  ],
+  "source": "microphone",
+  "batch": "20261214-133943-73811fd6",
+  "fingerprint": "4ac21d4eccdfd61fcb0ab5107e8238bfa2047f82cf32404333353115e7026737",
+  "excluded": 0,
+  "measurements_sha256": "47d722e7045cb3c7931000c8958417e8128cf651fc775f55064c64e272424074",
+  "finished": "2026-12-14T13:46:10+08:00"
+}

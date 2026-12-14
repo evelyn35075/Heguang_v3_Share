@@ -1,0 +1,121 @@
+{
+  "start": "2026-12-14T05:51:13.068234+08:00",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74 (virtual machine)",
+  "threads": 4,
+  "device": "cpu",
+  "compute": "int8",
+  "beam": 1,
+  "minimum_window_seconds": 8,
+  "temperature": 0,
+  "language": "zh",
+  "packages": {
+    "numpy": "2.3.5",
+    "av": "15.1.0",
+    "ctranslate2": "4.9.3",
+    "faster-whisper": "1.2.1",
+    "opencc-python-reimplemented": "0.1.7"
+  },
+  "python": "3.12.16",
+  "seed": 42,
+  "repeats": 3,
+  "items": [
+    {
+      "id": "Q01",
+      "text": "我想訂明天晚上六點，四位，想坐靠窗。",
+      "voice": "zh-TW-HsiaoYuNeural",
+      "sha256": "031a9fc0fd1624bd791108e9e77ddccac8f21620c3427c022d7d8c424396693f"
+    },
+    {
+      "id": "Q02",
+      "text": "那就六點半。",
+      "voice": "zh-TW-HsiaoYuNeural",
+      "sha256": "400262e4cb00f44fd7402473ff26abd6da37990be18438455c235994cdf7833b"
+    },
+    {
+      "id": "Q03",
+      "text": "我姓林，雙木林。",
+      "voice": "zh-TW-HsiaoYuNeural",
+      "sha256": "bf3831039993372e5f1bf29c34905f6f297888ec433ca4e3f4b89a9c359f4d9e"
+    },
+    {
+      "id": "Q04",
+      "text": "零九一二，三四五，六七八。",
+      "voice": "zh-TW-HsiaoYuNeural",
+      "sha256": "b1b084b3a685e5b41776b8509fe065872c4ace64c74ac33f5dafb0820a08eb64"
+    },
+    {
+      "id": "Q05",
+      "text": "沒錯。",
+      "voice": "zh-TW-HsiaoYuNeural",
+      "sha256": "557b61eafc7973d9bff93c0ecf93e210e0f0027ae6686a5da6f3b881adc45763"
+    },
+    {
+      "id": "Q06",
+      "text": "我要修改用餐人數。",
+      "voice": "zh-TW-HsiaoYuNeural",
+      "sha256": "97e6bd001efd419ed9db09fd188fb26eed52b395acd0fef62f5bbaeca5ff36a6"
+    },
+    {
+      "id": "Q07",
+      "text": "請幫我改成三位。",
+      "voice": "zh-TW-HsiaoYuNeural",
+      "sha256": "37ee2f98bcce46c213b5d58cab15583322030bc7254499e453449af548e2e7d4"
+    },
+    {
+      "id": "Q08",
+      "text": "確認訂位。",
+      "voice": "zh-TW-HsiaoYuNeural",
+      "sha256": "5eebc381a5b5834f80c13ae38dab76517b03ecb2b971b7d26e52038bfdcfde69"
+    },
+    {
+      "id": "Q09",
+      "text": "我想預訂後天中午十二點，兩個人。",
+      "voice": "zh-TW-YunJheNeural",
+      "sha256": "10a19702e994194ec8c76b2ca3ec364392cf376091a863d35dd83465f65fa69f"
+    },
+    {
+      "id": "Q10",
+      "text": "我姓蔡，蔡英文的蔡。",
+      "voice": "zh-TW-YunJheNeural",
+      "sha256": "b760e2138e20f37b32064c8d59d79c081e34794ab07aced0ce2fffbb6d257028"
+    },
+    {
+      "id": "Q11",
+      "text": "耳東陳。",
+      "voice": "zh-TW-YunJheNeural",
+      "sha256": "f6aeab40885187801040e9962657f342ce6ef8b0bae9f4f1958c07580a8d5cc2"
+    },
+    {
+      "id": "Q12",
+      "text": "對。",
+      "voice": "zh-TW-YunJheNeural",
+      "sha256": "dd0f510d2729bf38da8ef21f13fd7103c5e05b9e819e5aa9ac23beee085bdf3f"
+    },
+    {
+      "id": "Q13",
+      "text": "正確。",
+      "voice": "zh-TW-YunJheNeural",
+      "sha256": "5727ad1ea7d187cd7bd5d33b0a8f629b27d17854a58415651fdab5c99a009187"
+    },
+    {
+      "id": "Q14",
+      "text": "我想查詢訂位。",
+      "voice": "zh-TW-YunJheNeural",
+      "sha256": "cece1b1f848193526346b7faada724f2f4169f88c910319c723f535436c1d7f0"
+    },
+    {
+      "id": "Q15",
+      "text": "取消訂位。",
+      "voice": "zh-TW-YunJheNeural",
+      "sha256": "4dc73de4bc31f4a2f2139493e537e93ffac50bbec214e352c491e68a0b2eceb2"
+    },
+    {
+      "id": "Q16",
+      "text": "請幫我改成晚上七點。",
+      "voice": "zh-TW-YunJheNeural",
+      "sha256": "a612953fa4b7b2c6a25601ca9d30e7e26278c0544e5521b1444e45c7a7de72df"
+    }
+  ],
+  "finished": "2026-12-14T05:53:39.192801+08:00"
+}

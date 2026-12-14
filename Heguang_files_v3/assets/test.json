@@ -1,0 +1,82 @@
+[
+  {
+    "id": "Q01",
+    "text": "我想訂明天晚上六點，四位，想坐靠窗。",
+    "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+    "id": "Q02",
+    "text": "那就六點半。",
+    "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+    "id": "Q03",
+    "text": "我姓林，雙木林。",
+    "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+    "id": "Q04",
+    "text": "零九一二，三四五，六七八。",
+    "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+    "id": "Q05",
+    "text": "沒錯。",
+    "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+    "id": "Q06",
+    "text": "我要修改用餐人數。",
+    "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+    "id": "Q07",
+    "text": "請幫我改成三位。",
+    "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+    "id": "Q08",
+    "text": "確認訂位。",
+    "voice": "zh-TW-HsiaoYuNeural"
+  },
+  {
+    "id": "Q09",
+    "text": "我想預訂後天中午十二點，兩個人。",
+    "voice": "zh-TW-YunJheNeural"
+  },
+  {
+    "id": "Q10",
+    "text": "我姓蔡，蔡英文的蔡。",
+    "voice": "zh-TW-YunJheNeural"
+  },
+  {
+    "id": "Q11",
+    "text": "耳東陳。",
+    "voice": "zh-TW-YunJheNeural"
+  },
+  {
+    "id": "Q12",
+    "text": "對。",
+    "voice": "zh-TW-YunJheNeural"
+  },
+  {
+    "id": "Q13",
+    "text": "正確。",
+    "voice": "zh-TW-YunJheNeural"
+  },
+  {
+    "id": "Q14",
+    "text": "我想查詢訂位。",
+    "voice": "zh-TW-YunJheNeural"
+  },
+  {
+    "id": "Q15",
+    "text": "取消訂位。",
+    "voice": "zh-TW-YunJheNeural"
+  },
+  {
+    "id": "Q16",
+    "text": "請幫我改成晚上七點。",
+    "voice": "zh-TW-YunJheNeural"
+  }
+]

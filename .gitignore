@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+Heguang_files_v3/recordings/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
